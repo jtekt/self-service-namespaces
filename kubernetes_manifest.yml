@@ -53,7 +53,7 @@ spec:
             - name: AUTH_OIDC_ID
               value: public
             - name: AUTH_OIDC_ISSUER
-              value: https://keycloak.eks.jtektrnd.net/realms/jtekt
+              value: https://keycloak.jtektrnd.net/realms/jtekt
             - name: AUTH_URL
               value: https://self-service-namespaces.ssc.jtektrnd.net/
             - name: AUTH_TRUST_HOST
